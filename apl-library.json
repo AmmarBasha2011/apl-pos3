@@ -1,0 +1,20 @@
+{
+  "name": "pos3",
+  "package": "pos3",
+  "version": "1.0.0",
+  "title": "مكتبة pos3 للغة APL",
+  "description": "مكتبة pos3 للغة APL. كلمات عربية للغة APL تلف حزمة pos3.",
+  "entry": "pos3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pos3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pos3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pos3"
+}
